@@ -7,7 +7,7 @@ Create, find, modify and remove events in the device calendar. Not available on 
 To use npm
 
 ```bash
-npm install @capacitor/calendar
+npm install @capacitor/calendar@latest-8
 ```
 
 To use yarn
